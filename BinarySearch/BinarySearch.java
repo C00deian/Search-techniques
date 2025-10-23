@@ -40,7 +40,7 @@ public class BinarySearch {
         return -1;
     }
 
-    
+
     // recursive approach
     public static int binarySearchRecursive(int[] arr, int target, int left, int right) {
         if (left <= right) {
@@ -57,3 +57,19 @@ public class BinarySearch {
     }
 
 }
+
+
+
+// ⚙️ Time and Space Complexity 
+
+// Iterative:
+
+// ✅ Time complexity: O(log n)
+// ✅ Space complexity: O(1)
+
+
+// Recursive
+// | Type      | Complexity                            |
+// | --------- | ------------------------------------- |
+// | **Time**  | O(log n)                              |
+// | **Space** | O(log n) (because of recursion stack) |
